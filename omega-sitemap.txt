@@ -217,7 +217,6 @@ https://fanart.crackychan.net/art/artists/hodgepodge/
 https://fanart.crackychan.net/art/artists/hodgepodge/drawings/
 https://fanart.crackychan.net/art/artists/hodgepodge/photography/
 https://fanart.crackychan.net/art/artists/hodgepodge/wisdom/
-https://fanart.crackychan.net/art/artists/kanchi/
 https://fanart.crackychan.net/art/artists/krimsonjones/
 https://fanart.crackychan.net/art/artists/milkypockets/
 https://fanart.crackychan.net/art/artists/olivia/
@@ -262,7 +261,6 @@ https://fanart.crackychan.net/cosplay/from-crackypedia/
 https://fanart.crackychan.net/cosplay/from-dear-olivia/
 https://fanart.crackychan.net/cosplay/people/
 https://fanart.crackychan.net/cosplay/people/hodgepodge/
-https://fanart.crackychan.net/cosplay/people/kanchi/
 https://fanart.crackychan.net/cosplay/people/streetlights/
 https://fanart.crackychan.net/cosplay/submissions/
 https://fanart.crackychan.net/other/
@@ -488,6 +486,11 @@ https://photobuckets.kamistik.com/random/
 https://photobuckets.kamistik.com/robots.txt
 https://photobuckets.kamistik.com/scarecrowmaiden/
 https://photobuckets.kamistik.com/sitemap.xml
+https://skychan.org/
+https://skychan.org/board/
+https://skychan.org/cgi-bin/classic.rb
+https://skychan.org/robots.txt
+https://skychan.org/sitemap.txt
 https://skyqueen.cc/
 https://skyqueen.cc/archive/
 https://skyqueen.cc/archive/71master/
@@ -541,8 +544,3 @@ https://wish.kamistik.com/rightframe
 https://wish.kamistik.com/robots.txt
 https://wish.kamistik.com/sitemap.txt
 https://youtube.cracky-chan.tk/
-http://[2603:c020:c00a:c00:195:242:99:71]/
-http://[2603:c020:c00a:c00:195:242:99:71]/board/
-http://[2603:c020:c00a:c00:195:242:99:71]/cgi-bin/classic.rb
-http://[2603:c020:c00a:c00:195:242:99:71]/robots.txt
-http://[2603:c020:c00a:c00:195:242:99:71]/sitemap.txt
